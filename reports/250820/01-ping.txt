@@ -1,0 +1,5 @@
+# Nmap 7.95 scan initiated Wed Aug 20 06:45:30 2025 as: /usr/lib/nmap/nmap --privileged -sP -oN /home/kali/vuln-scanning-lab/reports/250820/01-ping.txt 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.00076s latency).
+MAC Address: 08:00:27:57:1E:BD (PCS Systemtechnik/Oracle VirtualBox virtual NIC)
+# Nmap done at Wed Aug 20 06:45:30 2025 -- 1 IP address (1 host up) scanned in 0.47 seconds
